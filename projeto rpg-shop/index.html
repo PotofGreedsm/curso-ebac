@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DICE & DUNGEONS - A sua loja de RPG</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== CABEÇALHO ========== -->
+  <header>
+    <div class="container topo">
+      <h1>DICE & DUNGEONS</h1>
+      <nav>
+        <ul>
+          <li><a href="#about">Sobre a loja</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== SOBRE: foto à esquerda, texto à direita ========== -->
+    <section id="about" class="container sobre">
+      <img class="foto" src="imagens/imagem fachada.png" alt="Fachada da loja RPG Cave">
+
+      <div>
+        <h2>Sobre a loja</h2>
+        <!-- TROCAR: textos -->
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet delectus, ipsum aspernatur excepturi quis illo. Et, aut, unde quod, quisquam fugiat porro rerum dolore nihil laudantium.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis obcaecati possimus omnis, sunt velit reprehenderit sequi asperiores magnam quia sed ex odit, quisquam ipsum molestiae.</p>
+
+        <!-- PRODUTOS -->
+        <ul class="icones">
+          <li><img src="imagens/imagem dado.png" alt="Dados"></li>
+          <li><img src="imagens/imagem miniatura.png" alt="Miniaturas"></li>
+          <li><img src="imagens/imagem livro.png" alt="Livros de RPG"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== CONTATO: três colunas ========== -->
+    <section id="contact" class="container">
+      <h2>Contato</h2>
+
+      <div class="colunas">
+        <div>
+          <h3>Fale conosco</h3>
+          <form>
+            <input type="text" name="nome" placeholder="Seu nome" aria-label="Seu nome" required>
+            <input type="email" name="email" placeholder="Seu e-mail" aria-label="Seu e-mail" required>
+            <input type="tel" name="telefone" placeholder="Seu telefone (opcional)" aria-label="Seu telefone">
+            <textarea name="mensagem" rows="9" placeholder="Sua mensagem" aria-label="Sua mensagem" required></textarea>
+            <button type="submit">Enviar</button>
+          </form>
+        </div>
+
+        <div>
+          <h3>Nos acompanhe</h3>
+          <!-- TROCAR: ícones e links -->
+          <ul class="icones">
+            <li><a href="#"><img src="imagens/instagram.png" alt="Instagram"></a></li>
+            <li><a href="#"><img src="imagens/facebook.png" alt="Facebook"></a></li>
+            <li><a href="#"><img src="imagens/youtube.png" alt="YouTube"></a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Venha até nós</h3>
+          <!-- TROCAR: endereço fictício -->
+          <p>Rua da Caverna, nº 20, Vila dos Dados - Manaus - AM</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== RODAPÉ ========== -->
+  <footer>
+    <p class="container">&copy; DICE & DUNGEONS - Todos os direitos reservados - 2026</p>
+  </footer>
+
+</body>
+</html>
